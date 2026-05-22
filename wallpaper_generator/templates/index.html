@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Wallpaper Generator</title>
+</head>
+
+<body>
+
+<h1>AI Wallpaper Generator</h1>
+
+<form method="POST">
+
+    <label>Select Theme:</label>
+
+    <select name="category">
+
+        <option value="cat">
+            Cats
+        </option>
+
+        <option value="Nature">
+            Nature
+        </option>
+
+    </select>
+
+    <br><br>
+
+    <button type="submit">
+        Generate Wallpaper
+    </button>
+
+</form>
+
+<br>
+
+{% if image %}
+
+<img
+    src="{{ url_for('static', filename=image) }}"
+    width="500"
+>
+
+{% endif %}
+
+</body>
+</html>
